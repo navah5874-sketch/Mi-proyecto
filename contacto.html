@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ecommerce - Inicio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="./css/app.css">
+    <link rel="stylesheet" href="">
+    <link rel="stylesheet" href="./css/bootstrap.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Playfair:ital,opsz,wght@0,5..1200,300..900;1,5..1200,300..900&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+<style>
+
+
+
+  .bg-success{
+    background-color: greenyellow !important;
+}
+
+.bg-info{
+    background-color: #bbdaf8 !important;
+}
+
+.redondeo{
+    border-radius: 20px 20px 0px 0px;
+}
+
+
+    .bounce{
+      transform: translateY(0,0);
+      transition-duration: .3s;
+      transition-timing-function: cubic-bezier(0.25, 0.1, 0.58, 1);
+    }
+    
+    .bounce:hover{
+      transform: translateY(-5px);
+    }
+
+    .escalado{
+      transition: transform .3s ease;
+    }
+
+    .escalado:hover{
+      transform: scale(1.1);
+    }
+
+    .rebote{
+      animation-name: rebote;
+      animation-duration: 1s;
+      animation-iteration-count: infinite;
+    }
+
+    @keyframes rebote{
+
+      50%{
+      transform: translateY(0);
+    }
+    
+    0%,
+    100%{
+      transform: translateY(3px);
+    }
+  }
+
+
+
+</style>
+
+
+
+</head>
+<body>
+
+        <header class="p-3 ">
+          <h1 class="text-center playfair-titulo">Tienda de <span class="text-primary">muebles</span></h1>
+        </header>
+
+
+
+        <nav class="navbar navbar-expand-lg bg-primary">
+  <div class="container-fluid">
+    <a class="navbar-brand text-light " href="#">Navbar</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav m-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link active text-light" aria-current="page" href="/">Inicio</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link active text-light" aria-current="page" href="/Nosotros.html">Nosotros</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link active text-light" aria-current="page" href="/tienda.html">Tienda</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link active text-light" aria-current="page" href="/blog.html"></a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link active text-light" aria-current="page" href="/Galeria.html">Galeria</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link active text-light" aria-current="page" href="/Contacto.html">contacto</a>
+        </li>
+
+
+      </ul>
+      <form class="d-flex" role="search">
+        <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search"/>
+        <button class="btn btn-outline-success" type="submit">Search</button>
+      </form>
+    </div>
+  </div>
+</nav>
+
+
+
+<div class="overflow-hidden"><article class="hero-image escalado">
+<div class="d-flex justify-content-center align-items-center">
+  <h2 class="text-light raleway-hero ">Seccion Contacto</h2>
+</div>
+</article>
+
+
+
+
+<main class="container-lg">
+  <h2 class="mt-4 text-center">Nuestros Productos</h2>
+
+<!-- SECCION PRODUCTO 1 -->
+<section class="my-5">
+
+
+  <article class="row gx-0 bounce">
+    <div class="col-lg-6 overflow-hidden px-0"><img class="w-100 escalado" src="./images/producto1.jpg" alt=""></div>
+    <div
+    class="col-lg-6  bg-primary text-light p-5 text-center d-flex flex-column justify-content-center align-items-center text-center">
+      <h3>Producto 1</h3>
+      <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Pariatur, aliquam quae aspernatur quos dolores, nam necessitatibus illum neque cum ducimus sunt quam iste at! Consectetur, harum cumque? Doloremque, illo labore!</p>
+      <span class="mb-3 fw-bold fs-4">$1,000</span>
+
+      <button type="button" class="rounded-3 py-2 px-3 bg-success btn-bounce" data-bs-toggle="modal" data-bs-target="#exampleModal9" ><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-cart3" viewBox="0 0 16 16">
+  <path d="M0 1.5A.5.5 0 0 1 .5 1H2a.5.5 0 0 1 .485.379L2.89 3H14.5a.5.5 0 0 1 .49.598l-1 5a.5.5 0 0 1-.465.401l-9.397.472L4.415 11H13a.5.5 0 0 1 0 1H4a.5.5 0 0 1-.491-.408L2.01 3.607 1.61 2H.5a.5.5 0 0 1-.5-.5M3.102 4l.84 4.479 9.144-.459L13.89 4zM5 12a2 2 0 1 0 0 4 2 2 0 0 0 0-4m7 0a2 2 0 1 0 0 4 2 2 0 0 0 0-4m-7 1a1 1 0 1 1 0 2 1 1 0 0 1 0-2m7 0a1 1 0 1 1 0 2 1 1 0 0 1 0-2"/>
+</svg>Agregar al carrito</button>
+    </div>
+        <!-- Modal -->
+<div class="modal fade" id="exampleModal9" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h1 class="modal-title fs-5" id="exampleModalLabel">Producto 1</h1>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+    
+      <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Pariatur, aliquam quae aspernatur quos dolores, nam necessitatibus illum neque cum ducimus sunt quam iste at! Consectetur, harum cumque? Doloremque, illo labore!</p>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+        <button type="button" class="btn btn-primary">Comprar</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+
+  </article>
+</section>
+
+
+
+<!-- SECCION PRODUCTO 2 Y 3 -->
+
+<section class="row">
+  <article class="bounce col-lg-6 overflow-hidden mb-4 mb-xs-4 mb-sm-4 ">
+    <div class="overflow-hidden"><img class="w-100 escalado" src="./images/producto2.jpg" alt=""></div>
+    <div
+    class=" bg-primary text-light p-5 text-center d-flex flex-column justify-content-center align-items-center text-center">
+      <h3>Producto 2</h3>
+      <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Pariatur, aliquam quae aspernatur quos dolores, nam necessitatibus illum neque cum ducimus sunt quam iste at! Consectetur, harum cumque? Doloremque, illo labore!</p>
+      <span class="mb-3 fw-bold fs-4">$2,000</span>
+
+      <button type="button" class="rounded-3 py-2 px-3 bg-success btn-bounce" data-bs-toggle="modal" data-bs-target="#exampleModal"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-cart3" viewBox="0 0 16 16">
+  <path d="M0 1.5A.5.5 0 0 1 .5 1H2a.5.5 0 0 1 .485.379L2.89 3H14.5a.5.5 0 0 1 .49.598l-1 5a.5.5 0 0 1-.465.401l-9.397.472L4.415 11H13a.5.5 0 0 1 0 1H4a.5.5 0 0 1-.491-.408L2.01 3.607 1.61 2H.5a.5.5 0 0 1-.5-.5M3.102 4l.84 4.479 9.144-.459L13.89 4zM5 12a2 2 0 1 0 0 4 2 2 0 0 0 0-4m7 0a2 2 0 1 0 0 4 2 2 0 0 0 0-4m-7 1a1 1 0 1 1 0 2 1 1 0 0 1 0-2m7 0a1 1 0 1 1 0 2 1 1 0 0 1 0-2"/>
+  </svg>Agregar al carrito</button>
+</div>
+
+    <!-- Modal -->
+<div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h1 class="modal-title fs-5" id="exampleModalLabel">Producto 2</h1>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+    
+      <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Pariatur, aliquam quae aspernatur quos dolores, nam necessitatibus illum neque cum ducimus sunt quam iste at! Consectetur, harum cumque? Doloremque, illo labore!</p>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+        <button type="button" class="btn btn-primary">Comprar</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+</article>
+  <article class="bounce col-lg-6 overflow-hidden ">
+    <div class="overflow-hidden"><img class="w-100 escalado" src="./images/producto3.jpg" alt=""></div>
+    <div
+    class=" bg-primary text-light p-5 text-center d-flex flex-column justify-content-center align-items-center text-center">
+      <h3>Producto 3</h3>
+      <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Pariatur, aliquam quae aspernatur quos dolores, nam necessitatibus illum neque cum ducimus sunt quam iste at! Consectetur, harum cumque? Doloremque, illo labore!</p>
+      <span class="mb-3 fw-bold fs-4">$3,000</span>
+      <button type="button" class="rounded-3 py-2 px-3 bg-success btn-bounce" data-bs-toggle="modal" data-bs-target="#exampleModal1"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-cart3" viewBox="0 0 16 16">
+  <path d="M0 1.5A.5.5 0 0 1 .5 1H2a.5.5 0 0 1 .485.379L2.89 3H14.5a.5.5 0 0 1 .49.598l-1 5a.5.5 0 0 1-.465.401l-9.397.472L4.415 11H13a.5.5 0 0 1 0 1H4a.5.5 0 0 1-.491-.408L2.01 3.607 1.61 2H.5a.5.5 0 0 1-.5-.5M3.102 4l.84 4.479 9.144-.459L13.89 4zM5 12a2 2 0 1 0 0 4 2 2 0 0 0 0-4m7 0a2 2 0 1 0 0 4 2 2 0 0 0 0-4m-7 1a1 1 0 1 1 0 2 1 1 0 0 1 0-2m7 0a1 1 0 1 1 0 2 1 1 0 0 1 0-2"/>
+</svg>Agregar al carrito</button>
+</div>
+<div class="modal fade" id="exampleModal1" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h1 class="modal-title fs-5" id="exampleModalLabel">Producto 3</h1>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+    
+      <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Pariatur, aliquam quae aspernatur quos dolores, nam necessitatibus illum neque cum ducimus sunt quam iste at! Consectetur, harum cumque? Doloremque, illo labore!</p>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">cerrar</button>
+        <button type="button" class="btn btn-primary">Comprar</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+
+
+  </article>
+
+
+</section>
+
+<!-- SECCION PRODUCTO 4, 5 y 6 -->
+
+<section class="row">
+  <article class="bounce col-lg-4 overflow-hidden mb-4 mb-xs-4 mb-sm-4">
+    <div class="overflow-hidden"><img class="w-100 escalado" src="./images/producto4.jpg" alt=""></div>
+    <div
+    class=" bg-primary text-light p-5 text-center d-flex flex-column justify-content-center align-items-center text-center">
+      <h3>Producto 4</h3>
+      <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Pariatur, aliquam quae aspernatur quos dolores, nam necessitatibus illum neque cum ducimus sunt quam iste at! Consectetur, harum cumque? Doloremque, illo labore!</p>
+      <span class="mb-3 fw-bold fs-4">$4,000</span>
+      <button type="button" class="rounded-3 py-2 px-3 bg-success btn-bounce" data-bs-toggle="modal" data-bs-target="#exampleModal2"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-cart3" viewBox="0 0 16 16">
+  <path d="M0 1.5A.5.5 0 0 1 .5 1H2a.5.5 0 0 1 .485.379L2.89 3H14.5a.5.5 0 0 1 .49.598l-1 5a.5.5 0 0 1-.465.401l-9.397.472L4.415 11H13a.5.5 0 0 1 0 1H4a.5.5 0 0 1-.491-.408L2.01 3.607 1.61 2H.5a.5.5 0 0 1-.5-.5M3.102 4l.84 4.479 9.144-.459L13.89 4zM5 12a2 2 0 1 0 0 4 2 2 0 0 0 0-4m7 0a2 2 0 1 0 0 4 2 2 0 0 0 0-4m-7 1a1 1 0 1 1 0 2 1 1 0 0 1 0-2m7 0a1 1 0 1 1 0 2 1 1 0 0 1 0-2"/>
+</svg>Agregar al carrito</button>
+    </div>
+        <!-- Modal -->
+<div class="modal fade" id="exampleModal2" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h1 class="modal-title fs-5" id="exampleModalLabel">Producto 4</h1>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+    
+      <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Pariatur, aliquam quae aspernatur quos dolores, nam necessitatibus illum neque cum ducimus sunt quam iste at! Consectetur, harum cumque? Doloremque, illo labore!</p>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+        <button type="button" class="btn btn-primary">Comprar</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+  </article>
+  <article class="bounce col-lg-4 overflow-hidden ">
+    <div class="overflow-hidden"><img class="w-100 escalado" src="./images/producto5.jpg" alt=""></div>
+    <div
+    class=" bg-primary text-light p-5 text-center d-flex flex-column justify-content-center align-items-center text-center">
+      <h3>Producto 5</h3>
+      <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Pariatur, aliquam quae aspernatur quos dolores, nam necessitatibus illum neque cum ducimus sunt quam iste at! Consectetur, harum cumque? Doloremque, illo labore!</p>
+      <span class="mb-3 fw-bold fs-4">$5,000</span>
+      <button type="button" class="rounded-3 py-2 px-3 bg-success btn-bounce" data-bs-toggle="modal" data-bs-target="#exampleModal3"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-cart3" viewBox="0 0 16 16">
+  <path d="M0 1.5A.5.5 0 0 1 .5 1H2a.5.5 0 0 1 .485.379L2.89 3H14.5a.5.5 0 0 1 .49.598l-1 5a.5.5 0 0 1-.465.401l-9.397.472L4.415 11H13a.5.5 0 0 1 0 1H4a.5.5 0 0 1-.491-.408L2.01 3.607 1.61 2H.5a.5.5 0 0 1-.5-.5M3.102 4l.84 4.479 9.144-.459L13.89 4zM5 12a2 2 0 1 0 0 4 2 2 0 0 0 0-4m7 0a2 2 0 1 0 0 4 2 2 0 0 0 0-4m-7 1a1 1 0 1 1 0 2 1 1 0 0 1 0-2m7 0a1 1 0 1 1 0 2 1 1 0 0 1 0-2"/>
+</svg>Agregar al carrito</button>
+</div>
+        <!-- Modal -->
+<div class="modal fade" id="exampleModal3" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h1 class="modal-title fs-5" id="exampleModalLabel">Producto 5</h1>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+    
+      <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Pariatur, aliquam quae aspernatur quos dolores, nam necessitatibus illum neque cum ducimus sunt quam iste at! Consectetur, harum cumque? Doloremque, illo labore!</p>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+        <button type="button" class="btn btn-primary">Comprar</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+</article>
+<article class="bounce col-lg-4 overflow-hidden ">
+    <div class="overflow-hidden"><img class="w-100 escalado" src="./images/producto6.jpg" alt=""></div>
+    <div
+    class=" bg-primary text-light p-5 text-center d-flex flex-column justify-content-center align-items-center text-center">
+      <h3>Producto 6</h3>
+      <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Pariatur, aliquam quae aspernatur quos dolores, nam necessitatibus illum neque cum ducimus sunt quam iste at! Consectetur, harum cumque? Doloremque, illo labore!</p>
+      <span class="mb-3 fw-bold fs-4">$6,000</span>
+      <button type="button" class="rounded-3 py-2 px-3 bg-success btn-bounce" data-bs-toggle="modal" data-bs-target="#exampleModal4"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-cart3" viewBox="0 0 16 16">
+  <path d="M0 1.5A.5.5 0 0 1 .5 1H2a.5.5 0 0 1 .485.379L2.89 3H14.5a.5.5 0 0 1 .49.598l-1 5a.5.5 0 0 1-.465.401l-9.397.472L4.415 11H13a.5.5 0 0 1 0 1H4a.5.5 0 0 1-.491-.408L2.01 3.607 1.61 2H.5a.5.5 0 0 1-.5-.5M3.102 4l.84 4.479 9.144-.459L13.89 4zM5 12a2 2 0 1 0 0 4 2 2 0 0 0 0-4m7 0a2 2 0 1 0 0 4 2 2 0 0 0 0-4m-7 1a1 1 0 1 1 0 2 1 1 0 0 1 0-2m7 0a1 1 0 1 1 0 2 1 1 0 0 1 0-2"/>
+</svg>Agregar al carrito</button>
+</div>
+        <!-- Modal -->
+<div class="modal fade" id="exampleModal4" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h1 class="modal-title fs-5" id="exampleModalLabel">Producto 6</h1>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+    
+      <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Pariatur, aliquam quae aspernatur quos dolores, nam necessitatibus illum neque cum ducimus sunt quam iste at! Consectetur, harum cumque? Doloremque, illo labore!</p>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+        <button type="button" class="btn btn-primary">Comprar</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+</article>
+
+
+</section>
+
+  <h2 class="mt-4 text-center">Categorias </h2>
+
+  <section class="row mt-4">
+    <article class="col-4 bounce">
+      <div class="redondeo shadow-lg shadow-sm shadow-black border border-primary">
+      <div class="overflow-hidden"><img class="w-100 escalado redondeo " src="./images/categoria1.jpg" alt=""></div>
+      <h2 class="text-center text-primary fw-normal fs-3 py-3 bg-info m-0">Categoria 1</h2>
+    </div>
+  </article>
+
+
+    <article class="col-4 bounce">
+      <div class="redondeo shadow-lg shadow-sm shadow-black border border-primary">
+      <div class="overflow-hidden"><img class="w-100 escalado redondeo " src="./images/categoria2.jpg" alt=""></div>
+      <h2 class="text-center text-primary fw-normal fs-3 py-3 bg-info m-0">Categoria 2</h2>
+    </div>
+  </article>
+
+
+      <article class="col-4 bounce ">
+      <div class="redondeo shadow-lg shadow-sm shadow-black border border-primary">
+      <div class="overflow-hidden"><img class="w-100 escalado redondeo " src="./images/categoria3.jpg" alt=""></div>
+      <h2 class="text-center text-primary fw-normal fs-3 py-3 bg-info m-0">Categoria 3</h2>
+    </div>
+  </article>
+    
+</section>
+
+
+
+</main>
+
+<footer class="container-fluid bg-dark text-light mt-5">
+
+  <section class="row p-5 text-center">
+
+    <article class="col-lg-4 bounce">
+
+      <h3>Categoria 1</h3>
+      <nav>
+        <ul class="list-unstyled lh-lg">
+          <li><a class="text-light text-decoration-none" href="">Oficina</a></li>
+          <li><a class="text-light text-decoration-none" href="">Cocina</a></li>
+          <li><a class="text-light text-decoration-none" href="">Jardin</a></li>
+          <li><a class="text-light text-decoration-none" href="">Cochera</a></li>
+          <li><a class="text-light text-decoration-none" href="">Dormitorio</a></li>
+        </ul>
+      </nav>
+
+    </article>
+    <article class="col-lg-4 bounce">
+
+      <h3>Sobre nosotros</h3>
+      <nav>
+        <ul class="list-unstyled lh-lg">
+          
+          <li><a class="text-light text-decoration-none" href="">Nuestra historia</a></li>
+          <li><a class="text-light text-decoration-none" href="">Mision, Vision y valores</a></li>
+          <li><a class="text-light text-decoration-none" href="">Carerra</a></li>
+          <li><a class="text-light text-decoration-none" href="">Politicas de privacidad</a></li>
+          <li><a class="text-light text-decoration-none" href="">Terminos del servicio</a></li>
+        </ul>
+      </nav>
+
+    </article>
+    <article class="col-lg-4 bounce">
+
+      <h3>Soporte</h3>
+      <nav>
+        <ul class="list-unstyled lh-lg">
+          <li><a class="text-light text-decoration-none" href="">Preguntas frecuentes</a></li>
+          <li><a class="text-light text-decoration-none" href="">Ayuda en linea</a></li>
+          <li><a class="text-light text-decoration-none" href="">Confianza y seguridad</a></li>
+
+        </ul>
+      </nav>
+
+    </article>
+    
+
+
+  </section>
+
+  <section class="bounce row text-center bg-secondary py-3 justify-content-center">
+
+    Todos los derechos reservados. <br>Tienda de Muebles
+
+  </section>
+
+</footer>
+
+
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
+  </body>
+
+
+
+</body>
+</html>

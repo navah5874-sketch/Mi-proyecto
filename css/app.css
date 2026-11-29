@@ -1,0 +1,73 @@
+/*reglas generales*/
+
+/*Media Query*/
+
+/** Reescribir colores */
+
+/** Productos */
+
+
+.hero-image{
+    min-height: 25rem;
+    background-image: url(../images/principal.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: 100% 90%;
+}
+
+
+
+
+.hero-image div {
+    min-height: inherit;
+
+    background-color: #00000056;
+    text-shadow: 1px 4px 3px #000;
+}
+
+
+.bg-success{
+    background-color: purple !important;
+}
+
+.btn-bounce{
+    animation: rebote 1s ease infinite;
+}
+
+@keyframes rebote{
+    0%{
+        transform: translateY(3px);
+    }
+
+    50%{
+        transform: translateY(0px);
+    }
+}
+
+
+
+.playfair-titulo {
+font-family: "Playfair", serif;
+font-optical-sizing: auto;
+font-weight: 500;
+font-style: normal;
+font-variation-settings:
+"wdth" 100;
+}
+
+
+.raleway-hero {
+font-family: "Raleway", sans-serif;
+font-optical-sizing: auto;
+font-weight: 600;
+font-style: normal;
+}
+
+.bg-info{
+    background-color: #e2effe;
+}
+
+
+.redondeo{
+    border-radius: 20px 20px 0px 0px;
+}
