@@ -9,8 +9,7 @@
 
 .hero-image{
     min-height: 25rem;
-    background-image: url(../images/principal.jpg);
-    background-repeat: no-repeat;
+
     background-size: cover;
     background-position: 100% 90%;
 }
